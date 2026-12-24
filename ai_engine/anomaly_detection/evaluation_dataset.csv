@@ -1,0 +1,31 @@
+level,service_name,message,timestamp,is_anomaly
+INFO,auth-service,User login successful,2026-12-24T08:00:00,0
+INFO,payment-service,Payment processed successfully,2026-12-24T08:01:00,0
+INFO,user-service,User profile retrieved,2026-12-24T08:02:00,0
+WARNING,auth-service,Login attempt failed once,2026-12-24T08:03:00,0
+INFO,inventory-service,Product stock updated,2026-12-24T08:04:00,0
+INFO,report-service,Daily report generated,2026-12-24T08:05:00,0
+WARNING,api-service,Request processing took slightly longer,2026-12-24T08:06:00,0
+INFO,notification-service,Email notification queued,2026-12-24T08:07:00,0
+INFO,auth-service,Session refreshed successfully,2026-12-24T08:08:00,0
+WARNING,inventory-service,Low stock warning generated,2026-12-24T08:09:00,0
+INFO,payment-service,Transaction validation completed,2026-12-24T08:10:00,0
+INFO,user-service,User preferences updated,2026-12-24T08:11:00,0
+WARNING,network-service,Network latency slightly elevated,2026-12-24T08:12:00,0
+INFO,report-service,Monthly report generated,2026-12-24T08:13:00,0
+INFO,notification-service,Push notification delivered,2026-12-24T08:14:00,0
+ERROR,database-service,Database connection pool exhausted,2026-12-24T08:15:00,1
+CRITICAL,payment-service,Payment gateway completely unavailable,2026-12-24T08:16:00,1
+ERROR,network-service,Connection timeout to remote server,2026-12-24T08:17:00,1
+CRITICAL,api-service,Service crashed due to memory failure,2026-12-24T08:18:00,1
+ERROR,auth-service,Authentication service failed repeatedly,2026-12-24T08:19:00,1
+CRITICAL,database-service,Database server connection refused,2026-12-24T08:20:00,1
+ERROR,inventory-service,Inventory synchronization exception,2026-12-24T08:21:00,1
+CRITICAL,network-service,Remote service unavailable,2026-12-24T08:22:00,1
+ERROR,api-service,API request timeout exception,2026-12-24T08:23:00,1
+CRITICAL,notification-service,Notification worker crashed unexpectedly,2026-12-24T08:24:00,1
+WARNING,payment-service,Payment retry scheduled after timeout,2026-12-24T08:25:00,0
+WARNING,database-service,Database query completed with warning,2026-12-24T08:26:00,0
+WARNING,api-service,Request completed with minor delay,2026-12-24T08:27:00,0
+INFO,network-service,Health check completed successfully,2026-12-24T08:28:00,0
+INFO,database-service,Database backup completed,2026-12-24T08:29:00,0
