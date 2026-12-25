@@ -21,6 +21,20 @@ The platform provides a centralized interface for monitoring incidents, analyzin
 - **Analytics Dashboard:** Visualize incident statistics and trends.
 - **Log Monitoring:** Process and analyze system logs through the dashboard.
 
+## Application Screenshots
+
+### 1. Dashboard Overview
+![SentinelAI Dashboard](screenshots/dashboard-overview.png)
+
+### 2. Incident Management
+![Incident Management](screenshots/incident-management.png)
+
+### 3. Log Monitoring
+![Log Monitoring](screenshots/log-monitoring.png)
+
+### 4. Analytics & Insights
+![Analytics Dashboard](screenshots/analytics-insights.png)
+
 ## Technology Stack
 
 | Layer | Technologies |
@@ -76,6 +90,11 @@ SentinelAI/
 │   │   ├── components/
 │   │   └── services/
 │   └── package.json
+├── screenshots/
+│   ├── dashboard-overview.png
+│   ├── incident-management.png
+│   ├── log-monitoring.png
+│   └── analytics-insights.png
 ├── tests/
 ├── .env.example
 ├── .gitignore
