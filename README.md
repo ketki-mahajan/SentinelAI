@@ -2,13 +2,23 @@
 
 An AI-powered incident management platform designed to detect anomalies, analyze system logs, identify potential root causes, correlate related incidents, and recommend resolution strategies.
 
-## Overview
+## 🔗 Project Links
+
+- **GitHub Repository:** [SentinelAI](https://github.com/ketki-mahajan/SentinelAI)
+- **GitHub Profile:** [Ketki Mahajan](https://github.com/ketki-mahajan)
+- **LinkedIn Profile:** [Ketki Mahajan](https://www.linkedin.com/in/ketki-mahajan-3484973b9/)
+- **Application Screenshots:** [View All Screenshots](https://github.com/ketki-mahajan/SentinelAI/tree/main/screenshots)
+- **Frontend Application:** `http://localhost:5173` (Local)
+- **Backend API:** `http://127.0.0.1:8000` (Local)
+- **Swagger API Documentation:** `http://127.0.0.1:8000/docs` (Local)
+
+## 📌 Overview
 
 SentinelAI combines machine learning, AI-driven analysis, and a modern dashboard to help teams monitor system activity and investigate incidents more efficiently.
 
 The platform provides a centralized interface for monitoring incidents, analyzing logs, tracking incident history, and generating AI-assisted recommendations.
 
-## Key Features
+## ✨ Key Features
 
 - **Anomaly Detection:** Detect unusual patterns in system logs using Isolation Forest.
 - **Incident Classification:** Automatically categorize incidents based on their characteristics.
@@ -21,21 +31,25 @@ The platform provides a centralized interface for monitoring incidents, analyzin
 - **Analytics Dashboard:** Visualize incident statistics and trends.
 - **Log Monitoring:** Process and analyze system logs through the dashboard.
 
-## Application Screenshots
+## 🖥️ Application Screenshots
 
 ### 1. Dashboard Overview
+
 ![SentinelAI Dashboard](screenshots/dashboard-overview.png)
 
 ### 2. Incident Management
+
 ![Incident Management](screenshots/incident-management.png)
 
 ### 3. Log Monitoring
+
 ![Log Monitoring](screenshots/log-monitoring.png)
 
 ### 4. Analytics & Insights
+
 ![Analytics Dashboard](screenshots/analytics-insights.png)
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -48,7 +62,7 @@ The platform provides a centralized interface for monitoring incidents, analyzin
 | LLM Integration | Ollama, Llama 3.2 |
 | API Communication | REST API, Axios |
 
-## System Architecture
+## 🏗️ System Architecture
 
 ```text
 React Frontend
@@ -75,7 +89,7 @@ FastAPI Backend
 PostgreSQL Database
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 SentinelAI/
@@ -102,7 +116,7 @@ SentinelAI/
 └── requirements.txt
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -155,7 +169,7 @@ From the project root:
 python -m uvicorn backend.app.main:app --reload
 ```
 
-Backend: `http://127.0.0.1:8000`
+Backend URL: `http://127.0.0.1:8000`
 
 Interactive API documentation: `http://127.0.0.1:8000/docs`
 
@@ -174,9 +188,9 @@ Start the development server:
 npm.cmd run dev
 ```
 
-Frontend: `http://localhost:5173`
+Frontend URL: `http://localhost:5173`
 
-## API Capabilities
+## 🔌 API Capabilities
 
 The backend provides REST API endpoints for:
 
@@ -189,9 +203,11 @@ The backend provides REST API endpoints for:
 - Incident history
 - Analytics summary
 
-Explore the interactive API documentation at `/docs`.
+Explore the interactive API documentation at:
 
-## Testing
+`http://127.0.0.1:8000/docs`
+
+## 🧪 Testing
 
 Run backend tests from the project root:
 
@@ -199,7 +215,7 @@ Run backend tests from the project root:
 pytest
 ```
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
 - Real-time log streaming and alerting
 - Advanced incident prediction
@@ -207,13 +223,14 @@ pytest
 - Production deployment and cloud infrastructure
 - Expanded automated incident response workflows
 
-## Author
+## 👩‍💻 Author
 
 **Ketki Mahajan**
 
 Computer Engineering | AI & Software Development
 
-GitHub: [ketki-mahajan](https://github.com/ketki-mahajan)
+- **GitHub:** [ketki-mahajan](https://github.com/ketki-mahajan)
+- **LinkedIn:** [Ketki Mahajan](https://www.linkedin.com/in/ketki-mahajan-3484973b9/)
 
 ---
 
