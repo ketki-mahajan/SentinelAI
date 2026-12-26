@@ -1,5 +1,6 @@
 
 import logging
+import os
 
 from fastapi import FastAPI, HTTPException, status
 from fastapi.middleware.cors import CORSMiddleware
@@ -12,13 +13,10 @@ from backend.app.api.incidents import router as incidents_router
 from backend.app.api.analytics import router as analytics_router
 
 
-# Logging configuration
 logging.basicConfig(level=logging.INFO)
-
 logger = logging.getLogger(__name__)
 
 
-# FastAPI application
 app = FastAPI(
     title="SentinelAI",
     description="Intelligent Incident Detection and Resolution Platform",
@@ -27,12 +25,19 @@ app = FastAPI(
 
 
 # CORS configuration
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173"
+]
+
+frontend_url = os.getenv("FRONTEND_URL")
+
+if frontend_url:
+    allowed_origins.append(frontend_url.rstrip("/"))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -46,7 +51,6 @@ app.include_router(incidents_router)
 app.include_router(analytics_router)
 
 
-# Root endpoint
 @app.get("/")
 def home():
     return {
@@ -56,7 +60,6 @@ def home():
     }
 
 
-# Application health check
 @app.get("/health")
 def health_check():
     return {
@@ -65,7 +68,6 @@ def health_check():
     }
 
 
-# Database health check
 @app.get("/db-health")
 def database_health():
     try:
