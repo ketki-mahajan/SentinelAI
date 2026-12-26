@@ -27,7 +27,9 @@
 - **Backend API:** `http://127.0.0.1:8000`
 - **Swagger API Documentation:** `http://127.0.0.1:8000/docs`
 
-*Note: The application currently runs locally and is not publicly deployed.*
+*Note: SentinelAI currently runs locally and is not publicly deployed.*
+
+---
 
 ## 📌 Overview
 
@@ -81,38 +83,36 @@ The goal is to make incident management more efficient through automated analysi
 | API Communication | REST API, Axios |
 | Testing | Pytest |
 
-*Additional AI/NLP integrations should be listed here once their implementation and execution have been verified.*
-
 ## 🏗️ System Architecture
 
 ```text
-                 React Frontend
-                       |
-                       | REST API
-                       v
-                 FastAPI Backend
-                       |
-          +------------+------------+
-          |            |            |
-          v            v            v
-    Incident       Log          AI Analysis
-    Management   Processing       Engine
-                                   |
-                       +-----------+-----------+
-                       |           |           |
-                       v           v           v
-                  Anomaly     Classification  Priority
-                  Detection                    Scoring
-                       |           |           |
-                       +-----------+-----------+
-                                   |
-                       +-----------+-----------+
-                       |           |           |
-                       v           v           v
-                  Root Cause  Correlation  Recommendations
-                   Analysis
-                       |
-                       v
+                  React Frontend
+                        |
+                        | REST API
+                        v
+                  FastAPI Backend
+                        |
+          +-------------+-------------+
+          |             |             |
+          v             v             v
+      Incident         Log        AI Analysis
+     Management     Processing      Engine
+                                     |
+                        +------------+------------+
+                        |            |            |
+                        v            v            v
+                    Anomaly    Classification  Priority
+                   Detection                    Scoring
+                        |            |            |
+                        +------------+------------+
+                                     |
+                        +------------+------------+
+                        |            |            |
+                        v            v            v
+                   Root Cause   Correlation  Recommendations
+                    Analysis
+                        |
+                        v
                 PostgreSQL Database
 ```
 
@@ -189,7 +189,7 @@ Activate the environment:
 .\venv\Scripts\Activate.ps1
 ```
 
-Install backend dependencies:
+Install dependencies:
 
 ```powershell
 pip install -r requirements.txt
@@ -205,4 +205,96 @@ Copy-Item .env.example .env
 
 Update the `.env` file with your local PostgreSQL database credentials and required configuration values.
 
-**Important:** Never commit your `.env
+**Important:** Never commit your `.env` file or expose database credentials in a public repository.
+
+### 4. Start the Backend
+
+From the project root, run:
+
+```powershell
+python -m uvicorn backend.app.main:app --reload
+```
+
+Backend URL:
+
+`http://127.0.0.1:8000`
+
+Interactive API documentation:
+
+`http://127.0.0.1:8000/docs`
+
+### 5. Set Up the Frontend
+
+Open a second terminal:
+
+```powershell
+cd frontend
+npm install
+```
+
+Start the frontend development server:
+
+```powershell
+npm.cmd run dev
+```
+
+Frontend URL:
+
+`http://localhost:5173`
+
+## 🔌 API Capabilities
+
+The backend provides REST API endpoints for:
+
+- Application health checks and database connectivity.
+- System log creation and retrieval.
+- Machine learning-based anomaly detection.
+- Log processing and analysis.
+- Incident creation, retrieval, and updates.
+- Incident classification and prioritization.
+- Incident analysis and correlation.
+- AI-assisted resolution recommendations.
+- Incident history and status tracking.
+- Analytics and incident summary.
+
+Explore the interactive API documentation:
+
+`http://127.0.0.1:8000/docs`
+
+## 🧪 Testing
+
+The backend test suite uses Pytest.
+
+Run the tests from the project root:
+
+```powershell
+pytest
+```
+
+The project previously achieved **126 passing backend tests**. Run the current test suite to verify the latest result.
+
+## 🔮 Future Enhancements
+
+- Real-time log streaming and automated alerting.
+- Advanced incident prediction using machine learning.
+- Integration with external monitoring platforms.
+- Enhanced AI-powered root cause investigation.
+- Automated incident response workflows.
+- Production deployment and cloud infrastructure.
+- Expanded retrieval-augmented generation (RAG) capabilities.
+
+## 👩‍💻 Author
+
+**Ketki Mahajan**
+
+Computer Engineering Graduate | AI & Software Development
+
+- **GitHub:** [ketki-mahajan](https://github.com/ketki-mahajan)
+- **LinkedIn:** [Ketki Mahajan](https://www.linkedin.com/in/ketki-mahajan-3484973b9/)
+
+---
+
+<p align="center">
+  <strong>SentinelAI</strong><br/>
+  Intelligent Monitoring • Incident Detection • AI-Assisted Resolution
+</p>
