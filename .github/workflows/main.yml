@@ -13,6 +13,9 @@ jobs:
     name: Backend Tests
     runs-on: ubuntu-latest
 
+    env:
+      PYTHONPATH: ${{ github.workspace }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -30,5 +33,9 @@ jobs:
           pip install -r requirements.txt
           pip install pytest
 
+      - name: Verify project imports
+        run: |
+          python -c "import ai_engine; print('ai_engine import successful')"
+
       - name: Run backend tests
-        run: pytest
+        run: python -m pytest
