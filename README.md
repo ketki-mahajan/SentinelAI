@@ -12,6 +12,12 @@
   <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/ketki-mahajan/SentinelAI/actions/workflows/main.yml">
+    <img src="https://github.com/ketki-mahajan/SentinelAI/actions/workflows/main.yml/badge.svg" alt="SentinelAI CI" />
+  </a>
+</p>
+
 ---
 
 ## 🔗 Project Links
