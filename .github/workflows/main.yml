@@ -31,11 +31,12 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install pytest
+          pip install pytest sentence-transformers
 
       - name: Verify project imports
         run: |
           python -c "import ai_engine; print('ai_engine import successful')"
+          python -c "import sentence_transformers; print('sentence-transformers import successful')"
 
       - name: Run backend tests
         run: python -m pytest
